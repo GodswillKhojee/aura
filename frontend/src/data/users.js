@@ -1,0 +1,122 @@
+export const users = [
+  {
+    id: "user1",
+    name: "Aman Kumar",
+    avatar: "/assets/users/aman.png",
+    campus: "chitkara",
+    email: "aman.kumar@chitkara.edu.in",
+    auraScore: 1250,
+    badges: ["Stargazer", "CodeBlitz", "Event Master"],
+    joinedClubs: ["gfg", "gdg", "ieee"],
+    mood: "Stellar Focus 🌟",
+    bio: "Full-stack developer | Hackathon enthusiast | Building the future one line at a time 💻"
+  },
+  {
+    id: "user2",
+    name: "Simran Kaur",
+    avatar: "/assets/users/simran.png",
+    campus: "chitkara",
+    email: "simran.kaur@chitkara.edu.in",
+    auraScore: 980,
+    badges: ["Social Comet", "Dance Queen", "Creative Soul"],
+    joinedClubs: ["vibenz", "dhwani", "photography"],
+    mood: "Galactic Joy ✨",
+    bio: "Dancer | Artist | Spreading cosmic vibes and positive energy everywhere ✨💃"
+  },
+  {
+    id: "user3",
+    name: "Rahul Sharma",
+    avatar: "/assets/users/rahul.png",
+    campus: "chitkara",
+    email: "rahul.sharma@chitkara.edu.in",
+    auraScore: 1420,
+    badges: ["Nebula Navigator", "Quest Master", "Tech Guru"],
+    joinedClubs: ["gfg", "dhwani", "robotics"],
+    mood: "Cosmic Energy ⚡",
+    bio: "MERN stack developer | Music lover | Open source contributor 🚀"
+  },
+  {
+    id: "user4",
+    name: "Priya Patel",
+    avatar: "/assets/users/priya.png",
+    campus: "chitkara",
+    email: "priya.patel@chitkara.edu.in",
+    auraScore: 1150,
+    badges: ["AI Pioneer", "Research Star", "Innovation Champion"],
+    joinedClubs: ["gdg", "ieee", "datascience"],
+    mood: "Neural Network Vibes 🧠",
+    bio: "AI/ML enthusiast | Research intern | Exploring the frontiers of deep learning 🤖"
+  },
+  {
+    id: "user5",
+    name: "Arjun Singh",
+    avatar: "/assets/users/arjun.png",
+    campus: "chitkara",
+    email: "arjun.singh@chitkara.edu.in",
+    auraScore: 890,
+    badges: ["Sports Champion", "Team Player"],
+    joinedClubs: ["sports", "fitness", "adventure"],
+    mood: "Athletic Aura 💪",
+    bio: "Basketball captain | Fitness freak | Believe in healthy mind, healthy code 🏀"
+  },
+  {
+    id: "user6",
+    name: "Neha Gupta",
+    avatar: "/assets/users/neha.png",
+    campus: "chitkara",
+    email: "neha.gupta@chitkara.edu.in",
+    auraScore: 1320,
+    badges: ["Design Wizard", "UI/UX Master", "Creative Genius"],
+    joinedClubs: ["design", "photography", "vibenz"],
+    mood: "Aesthetic Vibes 🎨",
+    bio: "UI/UX designer | Figma wizard | Creating beautiful digital experiences 🎨✨"
+  },
+  {
+    id: "user7",
+    name: "Karan Mehta",
+    avatar: "/assets/users/karan.png",
+    campus: "chitkara",
+    email: "karan.mehta@chitkara.edu.in",
+    auraScore: 1050,
+    badges: ["Blockchain Buff", "Crypto King"],
+    joinedClubs: ["blockchain", "fintech", "gfg"],
+    mood: "Decentralized Dreams 🔗",
+    bio: "Blockchain developer | Web3 enthusiast | Building the decentralized future 🌐"
+  },
+  {
+    id: "user8",
+    name: "Ananya Reddy",
+    avatar: "/assets/users/ananya.png",
+    campus: "chitkara",
+    email: "ananya.reddy@chitkara.edu.in",
+    auraScore: 1180,
+    badges: ["Content Creator", "Social Media Star", "Influencer"],
+    joinedClubs: ["media", "photography", "vibenz"],
+    mood: "Content Queen 👑",
+    bio: "Content creator | Digital marketer | Storyteller with 50k+ followers 📱✨"
+  },
+  {
+    id: "user9",
+    name: "Vikram Joshi",
+    avatar: "/assets/users/vikram.png",
+    campus: "chitkara",
+    email: "vikram.joshi@chitkara.edu.in",
+    auraScore: 950,
+    badges: ["Cybersecurity Pro", "Ethical Hacker"],
+    joinedClubs: ["cybersecurity", "ieee", "gfg"],
+    mood: "Security Shield 🛡️",
+    bio: "Cybersecurity enthusiast | CTF player | Protecting the digital realm 🔐"
+  },
+  {
+    id: "user10",
+    name: "Ishita Verma",
+    avatar: "/assets/users/ishita.png",
+    campus: "chitkara",
+    email: "ishita.verma@chitkara.edu.in",
+    auraScore: 1090,
+    badges: ["Startup Founder", "Entrepreneur", "Business Mind"],
+    joinedClubs: ["entrepreneurship", "business", "innovation"],
+    mood: "Startup Hustle 💼",
+    bio: "Founder @TechStartup | Building solutions | Turning ideas into reality 🚀💡"
+  }
+];
